@@ -42,6 +42,15 @@ def base_style_layout():
             @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
             @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
 
+        /* Hide top header bar & Deploy button */
+        header[data-testid="stHeader"],
+        [data-testid="stAppDeployButton"],
+        [data-testid="stToolbar"],
+        #MainMenu,
+        footer {
+            display: none !important;
+            visibility: hidden !important;
+        }
            h1 {
                 font-family: 'Climate Crisis', sans-serif !important;
                 font-size: 3rem !important;
