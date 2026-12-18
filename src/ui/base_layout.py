@@ -1,7 +1,9 @@
 import streamlit as st
 
+
 def base_style_home():
-    st.markdown("""
+  st.markdown(
+      """
         <style>
             .stApp{
                 background:#5865F2 !important;
@@ -15,81 +17,97 @@ def base_style_home():
                 min-height: 330px;
             }
         </style>
-    """, unsafe_allow_html=True)
+    """,
+      unsafe_allow_html=True,
+  )
+
 
 def base_style_dashboard():
-    st.markdown("""
+  st.markdown(
+      """
         <style>
             .stApp{
                 background:#E0E3FF !important;
             }
-            
         </style>
+    """,
+      unsafe_allow_html=True,
+  )
 
-    """,unsafe_allow_html=True)
 
 def base_style_layout():
-    st.markdown("""
+  st.markdown(
+      """
         <style>
             @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
             @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
 
-           #MainMenu,footer,header{
-           visibility:hidden;}
-           .block-container{
-            padding-top:1.5rem !important;
-           }
-
            h1 {
                 font-family: 'Climate Crisis', sans-serif !important;
-                font-size: 3.5rem !important;
-                line-height:1.1 !important;
-                margin-bottom:0rem !important;
+                font-size: 3rem !important;
+                line-height: 1.1 !important;
+                margin-bottom: 0rem !important;
            }
-            h0 {
-                font-family: 'Outfit', sans-serif !important;
-                font-size: 3.5rem !important;
-                line-height:1.1 !important;
-                margin-bottom:0rem !important;
-           }   
-            h2 {
-                font-family: 'Outfit', sans-serif !important;
+            h5 {
+                font-family: 'Climate Crisis', sans-serif !important;
                 font-size: 2rem !important;
-                line-height:1.1 !important;
+                line-height: 1.1 !important;
+                margin-bottom: 0rem !important;
+           }
+            h2 {
+                font-family: 'Climate Crisis', sans-serif !important;
+                font-size: 1.7rem !important;
+                line-height: 1.1 !important;
+                letter-spacing: 0.08em !important;
+                color: #36454F !important;
+                margin-bottom: 0rem !important;
+           }
+           h3, h4 {
+                font-family: 'Outfit', sans-serif;
+                color: white !important;
+           }
+           p {
+                font-family: 'Outfit', sans-serif !important;
                 color: black !important;
-                margin-bottom:0rem !important;
-           }                      
-           h3, h4, p{
-            font-family: 'Outfit', sans-serif;
            }
-           button{
+
+           /* Button containers */
+           button {
                 background: #5865F2 !important;
-                border-radius:1.5rem;
+                border-radius: 1.5rem !important;
                 color: white !important;
                 padding: 10px 20px !important;
-                transition : 0.25s ease-in-out !important;
+                transition: 0.25s ease-in-out !important;
            }
-           button[kind='secondary']{
+           button[kind='secondary'] {
                 background: #EB459E !important;
-                border-radius:1.5rem;
+                border-radius: 1.5rem !important;
                 color: white !important;
                 padding: 10px 20px !important;
-                transition : 0.25s ease-in-out !important;
+                transition: 0.25s ease-in-out !important;
            }
-
-           button[kind='tertiary']{
+           button[kind='tertiary'] {
                 background: black !important;
-                border-radius:1.5rem;
-                color: green !important;
+                border-radius: 1.5rem !important;
+                color: white !important;
                 padding: 10px 20px !important;
-                transition : 0.25s ease-in-out !important;
-           }
-           button:hover{
-           transform:scale(1.1)
+                transition: 0.25s ease-in-out !important;
            }
 
+           /* Override <p> inside buttons so button labels stay white */
+           button p,
+           button[kind='secondary'] p,
+           [data-testid="stBaseButton-secondary"] p {
+                color: #FFFFFF !important;
+           }
+           button[kind='tertiary'] p {
+                color: white !important;
+           }
+
+           button:hover {
+                transform: scale(1.05);
+           }
         </style>
-
-    """,unsafe_allow_html=True)
-
-
+    """,
+      unsafe_allow_html=True,
+  )
